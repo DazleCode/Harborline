@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "services": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
+  }
+}
