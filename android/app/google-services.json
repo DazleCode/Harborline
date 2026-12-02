@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "615064428430",
+    "project_id": "harborline-lab7",
+    "storage_bucket": "harborline-lab7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615064428430:android:c912bf03cde682c9510edf",
+        "android_client_info": {
+          "package_name": "com.example.lab7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK3O5K_XHoGLv7vKxQY54ejjenvlTMChM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
